@@ -1,0 +1,48 @@
+.titre{
+    display: flex;
+   align-items: center;
+}
+
+.imajo{
+   height: 300px;
+    width: 300px;
+    background-image: url(00.jpg);
+      background-repeat: no-repeat;
+background-size: contain;
+background-position: center;
+
+}
+
+.photo{
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-around;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+ .tru{
+        height: 400px;
+    width: 400px;
+    border-radius: 10px;
+    margin: 5px;
+    padding: 2PX;
+    background-repeat: no-repeat;
+background-size: cover;
+background-position-y: top;
+background-color: red;
+   
+}
+
+.imajo1{ background-image: url(3.jpg);}
+.imajo2{background-image: url(1.jpg);  }
+.imajo3{ background-image: url(2.jpg); }
+.imajo4{ background-image: url(0.jpg); }
+
+DIV .boton A {
+   margin: 0PX 50px;
+   padding: 5px;
+   text-decoration: none;
+   color:white;
+   background-color: green;
+   border-radius: 10px;
+}
